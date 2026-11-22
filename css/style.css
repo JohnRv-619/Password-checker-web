@@ -1,0 +1,14 @@
+body{
+    background-color: #0F172A;
+}
+h1{
+    margin-bottom: -15px;
+    color: #F8FAFC;
+}
+h4{
+    color: #94A3B8;
+}
+#champ{
+    width: 200px;
+    height: 20px;
+}
