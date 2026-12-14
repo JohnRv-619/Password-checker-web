@@ -20,9 +20,17 @@
         <h1>Ton mots de passe tiendrait combien de temps ? </h1>
         <p>Tape un mot de passe pour voir sa solidité. Rien n'est envoyé : tout reste dans ton navigateur</p>
         <div id="chaine">
-            <label for="">Mot de passe à tester</label>
-            <input type="text" placeholder="Essaie : azerty123">
+            <label for="place">Mot de passe à tester</label>
+            <div id="input">
+                <input type="text" id="place" placeholder="Essaie : azerty123">
+                <button>Masquer</button>
+            </div>
+            <progress id="avancement" value="10" max="100"></progress>
+            <div>
+                <h5>Commence à écrire.</h5>
+            </div>
         </div>
+        
     </div>
 </body>
 </html>
