@@ -1,58 +1,69 @@
+:root {
+    --main-bg : #eef3f7;
+    --second-bg: #fff;
+    --color-border: #cfd9e3;
+    --color-logo: #1f5fbf;
+    --color-font-second: #506172;
+    --main-font: Georgia, 'Times New Roman', Times, serif;
+    --font-second: 'Segoe UI', 'Roboto',Arial, sans-serif;
+}
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 body{
-    background-color: #eef3f7;
+    background-color: var(--main-bg);
 }
 #nav-bar{
+    position: fixed;
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: white;
+    background-color: var(--second-bg);
     padding: 20px 70px;
-    border-bottom: 1px #cfd9e3 solid;
+    border-bottom: 1px var(--color-border) solid;
 }
-#list{
+#nav-list{
     display: flex;
     gap: 22px;
 }
 #nav-bar h3{
     cursor: pointer;
-    color: #1f5fbf;
+    color: var(--color-logo);
     font-size: 1.25rem;
     font-weight: bold;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: var(--main-font);
 }
-#list a{
+#nav-list a{
     text-decoration: none;
     font-size: 1rem;
-    color: #506172
+    color: var(--color-font-second);
 }
-#body{
+#main-content{
     padding: 5rem 5vw 4rem;
     max-width: 800px;
     margin: auto;
 }
-#body h1{
+#main-content h1{
     font-size: 3.2rem;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: var(--main-font)
 }
-#body p{
+#main-content p{
     margin-top: 20px;
-    color: #506172;
-    font-family: 'Segoe UI', 'Roboto',Arial, sans-serif;
+    color: var(--color-font-second);
+    font-family: var(--font-second);
     padding-bottom: 30px;
 }
-#chaine{
-    background-color: white;
+#box-test{
+    background-color: var(--second-bg);
     padding: 20px 25px;
     border-radius: 10px;
-    border: 1px #cfd9e3 solid;
+    border: 1px var(--color-border) solid;
 }
-#chaine label{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+#box-test label{
+    font-family: var(--font-second);
     font-size: 1rem;
     font-weight: 600;
     color: #14202b;
@@ -64,17 +75,17 @@ body{
     align-items: center;
     gap: 10px;
 }
-#place{
+#test-password{
     padding: 0px 10px;
     width: 500px;
     height: 60px;
     border-radius: 10px;
     outline: none;
-    border: 2px #cfd9e3 solid;
+    border: 2px var(--color-border) solid;
     font-family: 'Courier New', Courier, monospace;
     font-size: 1.1rem;
 }
-#place:focus-visible{
+#test-password:focus-visible{
     outline: 3px solid #1f5fbf;
     outline-offset: 0;
 }
@@ -92,11 +103,32 @@ body{
     height: 20px;
     outline: none;
 }
-#change{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+#password-level{
+    font-family: var(--font-second);
     font-size: 1rem;
     font-weight: 600;
     color:  #14202b;
     max-height: 1.6rem;
     margin-bottom: 13px;
+}
+#list-verif{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    padding: 0;
+    padding-left: 5px;
+}
+#list-verif p{
+    margin:0;
+    padding: 0;
+    line-height: 2;
+}
+#list-verif p::before{
+    content: '❌';
+    color: #d33;
+}
+#list-verif p.valide::before{
+    content: '✔️';
+    color: #2a9d4b;
 }
