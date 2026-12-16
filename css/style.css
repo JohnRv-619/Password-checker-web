@@ -41,8 +41,13 @@ body{
     font-size: 1rem;
     color: var(--color-font-second);
 }
-#main-content{
+#content{
     padding: 5rem 5vw 4rem;
+    max-width: 900px;
+    margin: auto;
+}
+#main-content{
+    padding: 6rem 5vw 4rem;
     max-width: 800px;
     margin: auto;
 }
@@ -131,4 +136,35 @@ body{
 #list-verif p.valide::before{
     content: '✔️';
     color: #2a9d4b;
+}
+#second-content{
+    padding: 4rem 5vw 4rem;
+    max-width: 900px;
+    margin: auto;
+}
+.subtitle{
+    font-size: 1.7rem;
+    width: 100%;
+    padding-top: 40px;
+    font-family: var(--main-font);
+    font-weight: 600;
+    padding-bottom: 25px;
+}
+#section-one{
+    background-color: #fff;
+    padding: 30px 20px;
+    width: 100%s;
+    border-left: 8px var(--color-logo) solid;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#section-one h3{
+    font-family: var(--main-font);
+    font-size: 1.3rem;
+    padding-bottom: 10px;
+}
+#section-one p{
+    font-family: var(--font-second);
+    color: var(--color-font-second);
+    font-size: 1rem;
 }
