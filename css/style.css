@@ -168,3 +168,23 @@ body{
     color: var(--color-font-second);
     font-size: 1rem;
 }
+#section-two{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top:10px;
+}
+#section{
+    background-color: #fff;
+    padding: 25px 15px;
+    border-left: 4px var(--color-logo) solid;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#section h3{
+    font-family: var(--main-font);
+}
+#section p{
+    font-family: var(--font-second);
+    color: var(--color-font-second);
+}
