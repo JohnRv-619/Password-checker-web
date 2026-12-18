@@ -174,17 +174,25 @@ body{
     gap: 25px;
     margin-top:10px;
 }
-#section{
+.section{
     background-color: #fff;
     padding: 25px 15px;
     border-left: 4px var(--color-logo) solid;
     border-bottom-right-radius: 10px;
     border-top-right-radius: 10px;
 }
-#section h3{
+.section h3{
     font-family: var(--main-font);
 }
-#section p{
+.section p{
     font-family: var(--font-second);
     color: var(--color-font-second);
+}
+#section-three{
+    padding: 5rem 5vw 4rem;
+    max-width: 900px;
+    margin: auto;
+}
+#section-three h3{
+    font-family: var(--main-font);
 }
